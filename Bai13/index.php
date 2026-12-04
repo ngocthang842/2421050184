@@ -65,10 +65,26 @@
                 case "xoataikhoan":
                     include("xoataikhoan.php");
                     break;
+                case "capnhattaikhoan":
+                    include("capnhattaikhoan.php");
+                    break;
+                case "theloai":
+                    include("theloai.php");
+                    break;
+                case "themmoitheloai":
+                    include("themmoitheloai.php");
+                    break;
+                case "xoatheloai":
+                    include("xoatheloai.php");
+                    break;
+                case "capnhattheloai":
+                    include("capnhattheloai.php");
+                    break;
                 case "dangxuat":
                     session_destroy();
                     header('location: login.php');
                     break;
+                    
 
         }
         }
